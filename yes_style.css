@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #B7E4F9;
+    font-family: 'Baloo 2', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.header_text {
+    font-size: 3em;
+    color: white;
+    text-shadow:
+        -2px -2px 0 #FADADD,
+         2px -2px 0 #FADADD,
+        -2px  2px 0 #FADADD,
+         2px  2px 0 #FADADD;
+}
+
+.gif_container img {
+    width: 100%; 
+    max-width: 500px; 
+    height: auto; 
+}
